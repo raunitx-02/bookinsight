@@ -77,4 +77,12 @@ Response:
 - Response caching to minimize API calls
 
 ## 📸 Screenshots
-(Add screenshots of Dashboard, Book Detail, and QA Interface here)
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Book Detail
+![Book Detail](screenshots/book-detail.png)
+
+### Q&A Interface
+![QA Interface](screenshots/qa-interface.png)
